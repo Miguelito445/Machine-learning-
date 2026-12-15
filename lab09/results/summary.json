@@ -1,0 +1,70 @@
+{
+  "model": "cnn",
+  "trained_weights": false,
+  "environment": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
+    "physical_cores": 10,
+    "logical_cores": 12,
+    "max_clock_mhz": 1700,
+    "ram_gb": 16.8,
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "torch": "2.3.1+cpu",
+    "onnxruntime": "1.18.0",
+    "torch_default_threads": 10,
+    "plugged_in": false,
+    "cpu_load_percent_before": 2.2,
+    "model": "cnn",
+    "seed": 42,
+    "timestamp": "2026-12-15T00:50:58"
+  },
+  "torch_single_sample_ms": {
+    "p50": 0.665,
+    "p95": 1.0363549999999997,
+    "p99": 1.3392090000000025,
+    "mean": 0.67931,
+    "std": 0.22947243337004053,
+    "min": 0.2935,
+    "max": 1.8054
+  },
+  "onnx_single_sample_ms": {
+    "p50": 0.1199,
+    "p95": 0.15206,
+    "p99": 0.3250030000000003,
+    "mean": 0.12336799999999998,
+    "std": 0.03785207753528694,
+    "min": 0.089,
+    "max": 0.3847
+  },
+  "cold_start": {
+    "torch": {
+      "first_ms": 77.1939,
+      "steady_p50_ms": 0.665,
+      "first_over_steady": 116.08105263157894,
+      "slow_calls": 2
+    },
+    "onnx": {
+      "first_ms": 0.6079,
+      "steady_p50_ms": 0.1199,
+      "first_over_steady": 5.070058381984987,
+      "slow_calls": 1
+    }
+  },
+  "energy": {
+    "training": {
+      "seconds": 21.40841370000271,
+      "kwh": 0.0002765914246148857,
+      "kg_co2e": 0.00017514543462603485
+    },
+    "inference": {
+      "seconds": 15.243786599996383,
+      "kwh": 0.0001995066509102332,
+      "kg_co2e": 0.00012633319754258514
+    },
+    "inferences": 80000
+  },
+  "comparison": {
+    "welch_p": 8.10335341923933e-08,
+    "exceeds_run_to_run_variation": true
+  }
+}
